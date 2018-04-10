@@ -1,4 +1,4 @@
-# gAPIManagement
+# gAPI
 
 gAPIManagement allows to easily manage all your microservices by providing a simple and intuitive dashboard.
 
